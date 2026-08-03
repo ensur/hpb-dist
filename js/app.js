@@ -1,6 +1,6 @@
 /* Роутер экранов: показывает их по очереди, экраны зовут api.next() */
 (function () {
-  const ORDER = ['lock', 'newspaper', 'google', 'booking', 'captcha', 'wordle', 'fireworks'];
+  const ORDER = ['lock', 'google', 'booking', 'captcha', 'wordle', 'fireworks'];
   const screens = window.HPB_SCREENS || {};
   const app = document.getElementById('app');
   let idx = -1;
